@@ -1,0 +1,16 @@
+Payload | Vulnerability | DVWA Level | Result
+
+' OR '1'='1' # | SQL Injection | Low | Pending - record the actual application response
+<script>alert(1)</script> | Reflected XSS | Low | Pending - record whether a browser alert appears
+<script>alert(1)</script> | Stored XSS | Low | Pending - record whether the stored message executes when viewed
+127.0.0.1; id | Command Injection | Low | Pending - record whether the lab displays the command output
+harmless-test.txt (contains: Week 6 DVWA file-upload test) | File Upload | Low | Pending - record whether the file is accepted and where it is stored
+3-5 controlled invalid login attempts using a test username | Brute Force | Low | Pending - record whether attempts are accepted, blocked, delayed, or logged
+
+Repeat the relevant tests at DVWA Medium and add separate rows with DVWA Level = Medium.
+
+Notes:
+- Use these examples only on your own isolated DVWA lab.
+- For File Upload, create a plain .txt file; do not upload executable or malicious files.
+- For Brute Force, use only a test account and a small number of controlled attempts. Do not use real credentials or public systems.
+- Replace every Pending note with your observed result. Do not mark a test as successful unless you verified it.
